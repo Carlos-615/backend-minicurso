@@ -5,7 +5,7 @@ on:
     branches: [main]
 
 env:
-  IMAGE: docker.io/SEU_USUARIO/achados-e-perdidos-backend
+  IMAGE: docker.io/carlos0615/achados-e-perdidos-backend
   TAG: sha-${{ github.sha }}
 
 jobs:
