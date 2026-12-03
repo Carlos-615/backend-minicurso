@@ -47,7 +47,7 @@ jobs:
           docker push $IMAGE:$TAG
           docker push $IMAGE:latest
 
-            - name: Trigger Render Deploy
+      - name: Trigger Render Deploy
         env:
           RENDER_DEPLOY_HOOK: ${{ secrets.RENDER_DEPLOY_HOOK }}
         run: |
